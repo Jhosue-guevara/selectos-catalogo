@@ -162,6 +162,7 @@ input:focus,select:focus{outline:none;border-color:var(--verde);box-shadow:0 0 0
     </div>
     <div class="estado">
       PHP <?= e(PHP_VERSION) ?> &nbsp;·&nbsp; MySQL <?= e($estadoBD) ?>
+      &nbsp;·&nbsp; <a href="tienda.php" style="color:#fff">Tienda en linea</a>
     </div>
   </div>
 </div>
